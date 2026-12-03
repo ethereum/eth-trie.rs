@@ -15,14 +15,14 @@ documentation = "https://docs.rs/eth_trie"
 [dependencies]
 alloy-primitives = { version = "1.0", features = ["rlp"] }
 alloy-rlp = { version = "0.3.11", features = ["derive"] }
-hashbrown = "0.15"
-keccak-hash = "0.11"
+hashbrown = "0.17"
+keccak-hash = "0.12"
 log = "0.4.16"
-parking_lot = "0.12"
+parking_lot = "0.13"
 
 [dev-dependencies]
 alloy-primitives = { version = "1.0", features = ["getrandom", "rlp"] }
-rand = "0.9"
+rand = "0.10"
 hex = "0.4.2"
 criterion = "0.5.1"
 uuid = { version = "1.4.1", features = ["serde", "v4"] }

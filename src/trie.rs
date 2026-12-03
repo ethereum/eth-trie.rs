@@ -1073,7 +1073,7 @@ mod tests {
     use alloy_rlp::EMPTY_STRING_CODE;
     use rand::distr::Alphanumeric;
     use rand::seq::SliceRandom;
-    use rand::{rng, Rng};
+    use rand::{rng, RngExt};
     use std::collections::{HashMap, HashSet};
     use std::sync::Arc;
 
